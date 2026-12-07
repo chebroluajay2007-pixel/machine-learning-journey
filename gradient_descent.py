@@ -1,6 +1,7 @@
 import numpy as np
 X=np.array([500,800,1000,1200,1500],dtype=float)
 y=np.array([25,40,50,60,75],dtype=float)
+# initial weight and bias
 w=0.02
 b=3.0
 learning_rate=0.0000005
